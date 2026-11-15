@@ -8,13 +8,13 @@ Araştırma Yöntemi
 
 Katılımcılara gerçek ve yapay zekâ tarafından oluşturulan fotoğraflar gösterilecek, hangi fotoğrafların gerçek olduğunu tahmin etmeleri istenecektir.
 
-Veri Toplama
+Veri Kaynağı
 
-Katılımcıların cevapları Google Forms aracılığıyla toplanacaktır.
+Bu çalışmada yeni katılımcılardan anket veya görüşme yoluyla veri toplanmamıştır. Daha önce yayımlanmış bilimsel bir araştırma kapsamında oluşturulan ve açık erişime sunulan mevcut veri seti kullanılmıştır. Veri seti, gerçek ve yapay zekâ tarafından oluşturulan fotoğraflara ilişkin insan değerlendirmelerini içermektedir.
 
 Veri Analizi
 
-Cevaplar incelenerek katılımcıların doğru tahmin oranları hesaplanacaktır.
+Mevcut veri setindeki değerlendirme cevapları Python programlama dili kullanılarak analiz edilecektir. Pandas kütüphanesiyle veriler incelenecek, katılımcıların doğru ve yanlış tahminleri karşılaştırılarak başarı oranları hesaplanacaktır. Elde edilen sonuçlar Matplotlib kütüphanesi kullanılarak grafiklerle görselleştirilecektir.
 -------------------------------------------------------------------------------------
 UML Diyagramları
 

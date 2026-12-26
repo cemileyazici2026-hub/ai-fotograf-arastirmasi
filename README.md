@@ -6,8 +6,7 @@ Bu projede insanların gerçek fotoğraflar ile yapay zekâ tarafından oluştur
 
 Araştırma Yöntemi
 
-Katılımcılara gerçek ve yapay zekâ tarafından oluşturulan fotoğraflar gösterilecek, hangi fotoğrafların gerçek olduğunu tahmin etmeleri istenecektir.
-
+Bu çalışmada daha önce yayımlanmış bilimsel bir araştırmaya ait açık erişimli veri seti kullanılmıştır. Yeni katılımcılardan anket veya görüşme yoluyla veri toplanmamıştır. Mevcut veri setindeki insan değerlendirmeleri incelenerek gerçek ve yapay zekâ tarafından oluşturulan fotoğrafları ayırt etme başarısı analiz edilmiştir.
 Veri Kaynağı
 
 Bu çalışmada yeni katılımcılardan anket veya görüşme yoluyla veri toplanmamıştır. Daha önce yayımlanmış bilimsel bir araştırma kapsamında oluşturulan ve açık erişime sunulan mevcut veri seti kullanılmıştır. Veri seti, gerçek ve yapay zekâ tarafından oluşturulan fotoğraflara ilişkin insan değerlendirmelerini içermektedir.
@@ -40,7 +39,7 @@ Sistemin temel sınıflarını, özelliklerini, metotlarını ve aralarındaki i
 
 Proje Durumu
 
-Bu proje, Yazılım Mühendisliği Temelleri dersi kapsamında sistemin kodlama aşamasından önce modellenmesi amacıyla hazırlanmıştır. UML diyagramları ile sistemin işleyişi ve yapısı açıklanmıştır.
+Projenin UML modelleme ve veri analizi aşamaları tamamlanmıştır. Python, Pandas ve Matplotlib kullanılarak veri seti incelenmiş, istatistiksel hesaplamalar yapılmış ve grafikler oluşturulmuştur. Çalışma, mevcut bilimsel araştırmanın sonuçlarının değerlendirilmesine dayanmaktadır.
 
 -------------------------------------------------------------------------------------
 
